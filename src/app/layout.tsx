@@ -4,6 +4,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import { siteInfo } from "@/lib/site-data";
 import { getLocalBusinessSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import GoogleAds from "@/components/GoogleAds/GoogleAds";
 import "./globals.css";
 
 const barlow = Barlow({
@@ -84,6 +85,7 @@ export default function RootLayout({
         {children}
       </body>
       <GoogleAnalytics gaId="G-DL3B9QNTYW" />
+      <GoogleAds />
     </html>
   );
 }
